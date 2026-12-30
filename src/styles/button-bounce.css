@@ -1,0 +1,52 @@
+@keyframes buttonBounceDots {
+  20% {
+    background-position:
+      0% 0%,
+      50% 50%,
+      100% 50%;
+  }
+  40% {
+    background-position:
+      0% 100%,
+      50% 0%,
+      100% 50%;
+  }
+  60% {
+    background-position:
+      0% 50%,
+      50% 100%,
+      100% 0%;
+  }
+  80% {
+    background-position:
+      0% 50%,
+      50% 50%,
+      100% 100%;
+  }
+}
+
+.button-bounce-loader {
+  width: 38px;
+  aspect-ratio: 2;
+  --button-loader-dot: no-repeat radial-gradient(circle closest-side, currentColor 90%, #0000);
+  background:
+    var(--button-loader-dot) 0% 50%,
+    var(--button-loader-dot) 50% 50%,
+    var(--button-loader-dot) 100% 50%;
+  background-size: calc(100% / 3) 50%;
+  animation: buttonBounceDots 1s infinite linear;
+}
+
+.button-bounce-loader.button-bounce-loader-sm,
+.button-bounce-loader-sm {
+  width: 24px;
+}
+
+/*
+#zpay-backdrop {
+  opacity: 1 !important;
+  background: rgba(4, 10, 34, 0.5) !important;
+  backdrop-filter: blur(32px) !important;
+  -webkit-backdrop-filter: blur(32px) !important;
+}
+*/
